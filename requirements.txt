@@ -1,0 +1,8 @@
+Pandas
+Matplotlib
+Numpy
+Tensorflow
+PyTorch
+Kaggle
+Scikit-learn
+Seaborn

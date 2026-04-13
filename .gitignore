@@ -1,0 +1,15 @@
+#python
+_pycache_/
+*.pyc
+
+#notebook
+.ipynb_checkpoints/
+
+#data
+data/
+
+#models
+models/
+
+#environnement
+.env
